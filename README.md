@@ -61,3 +61,6 @@ This repository includes the C# source code for each pattern in three different 
 ---
 
 Each pattern example is structured to provide clarity and applicability for both academic study and real-world application. Explore each pattern folder for the code and additional notes.
+
+
+_Last checked: 10 December 2026_
